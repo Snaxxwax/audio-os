@@ -1,0 +1,5 @@
+{
+  "name": "Reaper Producer Agent (RPA) Console",
+  "description": "Headless frontend interface for the Reaper Producer Agent automated mixing pipeline.",
+  "requestFramePermissions": []
+}
